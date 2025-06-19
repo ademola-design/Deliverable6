@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Concepts Presentation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DOM Concepts Presentation</h1>
+            <p class="subtitle">Interactive demonstration of DOM Selectors, DOM Events, and Callback Functions</p>
+        </header>
+        
+        <div class="concepts-grid">
+            <!-- DOM Selectors Card -->
+            <div class="concept-card">
+                <div class="concept-title">
+                    <div class="concept-icon">
+                        <i class="fas fa-mouse-pointer"></i>
+                    </div>
+                    DOM Selectors
+                </div>
+                
+                <div class="explanation">
+                    DOM Selectors allow you to select HTML elements to manipulate. Common methods include:
+                    <div class="code-block">
+                        document.getElementById()<br>
+                        document.querySelector()<br>
+                        document.querySelectorAll()<br>
+                        document.getElementsByClassName()<br>
+                        document.getElementsByTagName()
+                    </div>
+                </div>
+                
+                <div class="demo-area">
+                    <p>Try selecting elements below:</p>
+                    <div id="selector-demo">
+                        <div class="element" id="element1">Element 1 (ID: element1)</div>
+                        <div class="element" id="element2">Element 2 (ID: element2)</div>
+                        <div class="element" id="element3">Element 3 (ID: element3)</div>
+                        <div class="element" id="element4">Element 4 (ID: element4)</div>
+                    </div>
+                    
+                    <div class="controls">
+                        <button class="btn btn-primary" id="selectById">
+                            <i class="fas fa-bullseye"></i> Select by ID
+                        </button>
+                        <button class="btn btn-primary" id="selectByClass">
+                            <i class="fas fa-object-group"></i> Select by Class
+                        </button>
+                        <button class="btn btn-primary" id="selectByTag">
+                            <i class="fas fa-tag"></i> Select by Tag
+                        </button>
+                        <button class="btn btn-danger" id="resetSelectors">
+                            <i class="fas fa-undo"></i> Reset
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DOM Events Card -->
+            <div class="concept-card">
+                <div class="concept-title">
+                    <div class="concept-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    DOM Events
+                </div>
+                
+                <div class="explanation">
+                    DOM Events are actions that occur on web pages. JavaScript can react to these events:
+                    <div class="code-block">
+                        element.addEventListener('click', callback)<br>
+                        element.onclick = callback<br>
+                        element.addEventListener('mouseover', callback)<br>
+                        element.addEventListener('keydown', callback)
+                    </div>
+                </div>
+                
+                <div class="demo-area">
+                    <p>Interact with the elements below to trigger events:</p>
+                    <div class="element event" id="clickableElement">
+                        Click me to change color!
+                    </div>
+                    <div class="element event" id="hoverableElement">
+                        Hover over me to see an effect!
+                    </div>
+                    
+                    <div class="event-log" id="eventLog">
+                        <div class="log-entry">Event log will appear here...</div>
+                    </div>
+                    
+                    <div class="controls">
+                        <button class="btn btn-warning" id="clearLog">
+                            <i class="fas fa-trash"></i> Clear Log
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Callback Functions Card -->
+            <div class="concept-card">
+                <div class="concept-title">
+                    <div class="concept-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    Callback Functions
+                </div>
+                
+                <div class="explanation">
+                    Callback functions are functions passed as arguments to other functions. They are executed later when an event occurs or a task completes.
+                    <div class="code-block">
+                        // Asynchronous callback<br>
+                        setTimeout(callback, 1000)<br><br>
+                        
+                        // Event listener callback<br>
+                        button.addEventListener('click', callback)<br><br>
+                        
+                        // Higher-order function<br>
+                        function process(data, callback) {<br>
+                        &nbsp;&nbsp;// Process data<br>
+                        &nbsp;&nbsp;callback(result);<br>
+                        }
+                    </div>
+                </div>
+                
+                <div class="demo-area">
+                    <p>Demonstration of callback functions:</p>
+                    <div class="element" id="callbackDemo">
+                        Result will appear here...
+                    </div>
+                    
+                    <div class="controls">
+                        <button class="btn btn-success" id="simpleCallback">
+                            <i class="fas fa-play"></i> Simple Callback
+                        </button>
+                        <button class="btn btn-success" id="asyncCallback">
+                            <i class="fas fa-clock"></i> Async Callback
+                        </button>
+                        <button class="btn btn-success" id="callbackChain">
+                            <i class="fas fa-link"></i> Callback Chain
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>DOM Concepts Presentation | Created with HTML, CSS & JavaScript</p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
